@@ -1,0 +1,6 @@
+{
+  "name": "Urban Bites",
+  "description": "A modern, responsive one-page restaurant showcase for Urban Bites featuring wood-fired cuisine, interactive menu filtering, and validated contact inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
